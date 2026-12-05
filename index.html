@@ -4,6 +4,21 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Yago Viana Scarpati — IT Infrastructure Portfolio</title>
+<meta name="description" content="Portfólio de Yago Viana Scarpati, Analista de IAM Sênior no Asaas — gestão de identidades e acessos, Entra ID, Google Workspace, PAM e segurança da informação."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://YagoScarpati.github.io/it-infrastructure/"/>
+<meta property="og:site_name" content="Yago Viana Scarpati — IT Infrastructure Portfolio"/>
+<meta property="og:title" content="Yago Viana Scarpati — Analista de IAM Sênior"/>
+<meta property="og:description" content="Analista de IAM Sênior no Asaas · IAM/IDM · Entra ID · Google Workspace · PAM · Segurança da Informação"/>
+<meta property="og:image" content="https://YagoScarpati.github.io/it-infrastructure/og-cover.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="Yago Viana Scarpati — Analista de IAM Sênior"/>
+<meta property="og:locale" content="pt_BR"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Yago Viana Scarpati — Analista de IAM Sênior"/>
+<meta name="twitter:description" content="Analista de IAM Sênior no Asaas · IAM/IDM · Entra ID · Google Workspace · PAM · Segurança da Informação"/>
+<meta name="twitter:image" content="https://YagoScarpati.github.io/it-infrastructure/og-cover.jpg"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"/>
 <style>
 :root {
@@ -33,7 +48,11 @@ body {
   font-family: 'DM Mono', monospace;
   min-height: 100vh;
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
+::selection { background: rgba(242,140,40,0.22); color: var(--text); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
 /* ── GRID BG ── */
 body::before {
@@ -95,8 +114,8 @@ body::before {
   font-family: 'Syne', sans-serif;
   font-size: clamp(2.8rem, 7vw, 6rem);
   font-weight: 800;
-  line-height: 1.0;
-  letter-spacing: -0.02em;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
   margin-bottom: 8px;
   opacity: 0;
   animation: fadeUp 0.6s 0.35s forwards;
@@ -112,10 +131,12 @@ body::before {
 
 .hero-role {
   font-family: 'Lora', serif;
-  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
   color: var(--dim);
   font-style: italic;
-  margin-bottom: 32px;
+  line-height: 1.55;
+  max-width: 640px;
+  margin-bottom: 36px;
   opacity: 0;
   animation: fadeUp 0.6s 0.5s forwards;
 }
@@ -135,10 +156,12 @@ body::before {
 }
 .stat-num {
   font-family: 'Syne', sans-serif;
-  font-size: 2rem;
+  font-size: 2.1rem;
   font-weight: 800;
   color: var(--accent-ink);
   line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
 }
 .stat-label {
   font-size: 0.7rem;
@@ -168,7 +191,9 @@ body::before {
 .badge:hover {
   border-color: var(--accent);
   color: var(--accent-ink);
-  background: rgba(242,140,40,0.05);
+  background: rgba(242,140,40,0.08);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(242,140,40,0.14);
 }
 .badge.accent {
   border-color: var(--accent);
@@ -253,6 +278,7 @@ nav {
 .tab-btn.active {
   color: var(--accent-ink);
   border-bottom-color: var(--accent);
+  font-weight: 500;
 }
 
 /* ── SECTIONS ── */
@@ -280,7 +306,17 @@ section.active { display: block; }
   font-size: clamp(1.8rem, 4vw, 3rem);
   font-weight: 800;
   margin-bottom: 60px;
-  line-height: 1.1;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+.section-title::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--accent2), var(--accent3));
+  margin-top: 18px;
 }
 
 /* ── SOBRE ── */
@@ -366,11 +402,16 @@ section.active { display: block; }
 .project-card {
   border: 1px solid var(--border);
   background: var(--surface);
-  border-radius: 6px;
+  border-radius: 10px;
   overflow: hidden;
-  transition: border-color 0.2s;
+  box-shadow: 0 1px 3px rgba(42,31,22,0.04);
+  transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
 }
-.project-card:hover { border-color: var(--accent2); }
+.project-card:hover {
+  border-color: var(--accent2);
+  box-shadow: 0 14px 36px rgba(242,140,40,0.14);
+  transform: translateY(-2px);
+}
 
 .project-header {
   padding: 28px 32px;
@@ -449,7 +490,7 @@ section.active { display: block; }
   padding: 16px 20px;
   background: var(--surface2);
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 10px;
   min-width: 130px;
 }
 .metric-val {
@@ -500,8 +541,9 @@ section.active { display: block; }
 .script-card {
   border: 1px solid var(--border);
   background: var(--surface);
-  border-radius: 6px;
-  padding: 24px;
+  border-radius: 10px;
+  padding: 26px;
+  box-shadow: 0 1px 3px rgba(42,31,22,0.04);
   transition: all 0.25s;
   cursor: default;
 }
@@ -610,11 +652,12 @@ section.active { display: block; }
 
 .tl-dot {
   position: absolute;
-  left: -44px;
+  left: -45px;
   top: 6px;
-  width: 10px; height: 10px;
+  width: 12px; height: 12px;
   border-radius: 50%;
   background: var(--accent);
+  border: 2px solid #fff;
   box-shadow: 0 0 0 4px rgba(242,140,40,0.22);
 }
 
@@ -682,6 +725,12 @@ section.active { display: block; }
   border-radius: 100px;
   font-size: 0.74rem;
   color: var(--dim);
+  transition: border-color 0.2s, background 0.2s, transform 0.2s;
+}
+.chip:hover {
+  border-color: var(--accent);
+  background: rgba(242,140,40,0.06);
+  transform: translateY(-1px);
 }
 
 /* ── NOTA E LINKS DOS SCRIPTS ── */
@@ -780,12 +829,17 @@ section.active { display: block; }
 
 /* ── RESPONSIVE ── */
 @media (max-width: 768px) {
-  .about-grid { grid-template-columns: 1fr; }
-  .hero { padding: 60px 6vw; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .hero { padding: 64px 6vw 72px; }
+  .hero-stats { gap: 24px; }
+  .hero-contacts { gap: 14px; }
   nav { padding: 0 4vw; }
-  section { padding: 60px 6vw; }
+  section { padding: 56px 6vw; }
+  .section-title { margin-bottom: 40px; }
+  .project-header { padding: 22px 20px; gap: 14px; }
   .project-body { padding: 0 20px 24px 20px; }
   .metrics-row { gap: 12px; }
+  .tl-item { margin-bottom: 44px; }
 }
 </style>
 </head>
